@@ -41,7 +41,7 @@
 
 <br/><br/>
 [Data Analyst Professional](https://www.datacamp.com/certificate/DA0021347299859)
-
+<br/><br/>
 
 ---
 
