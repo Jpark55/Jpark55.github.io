@@ -1,42 +1,47 @@
 ## Technical Projects & Automation
 
-### Desktop QA & Workflow Automation Script (Personal Productivity Tool)
-* **Stack:** Python (`PyAutoGUI`, `Tkinter`)
-* **Overview:** Developed a custom local desktop GUI application to streamline personal post-funding QA workflows and repetitive system navigation. Built a simple interface to select business channels and product types, allowing the script to automatically navigate designated BytePro fields, enter loan data points, trigger document templates, and execute standardized file printing/saving routines for individual daily processing.
+### Endpoint-Compliant LOS & QA Workflow Automation
+* **Stack:** Python (`PyAutoGUI`, `Tkinter`), PowerShell
+* **Overview:** Built a custom desktop GUI application in Python to automate repetitive post-funding QA screen navigation, loan data entry, document template triggers, and standardized file printing/saving routines in BytePro. When enterprise endpoint security controls (ManageEngine) restricted unsigned `.exe` binaries at Emet Mortgage, ported the automation workflows into native **PowerShell** scripts to streamline LendingQB (LQB) data entry and daily audit routines within strict corporate security boundaries.
 
-### Custom SQL Reporting & AUS Logic Queries
+### Multi-Tab MERS & Collateral Reconciliation Models
+* **Stack:** Advanced Excel, Google Sheets, LendingQB (LQB), Onslow, MERS
+* **Overview:** Engineered automated multi-tab reconciliation workbooks cross-referencing LendingQB pipeline exports against Onslow MERS transfer and collateral status reports. Automated exception flagging and dynamically distributed loan-level action items across individual post-closers' worksheets to prevent investor suspense and delivery delays.
+
+### Custom SQL Reporting & AUS Decisioning Logic
 * **Stack:** SQL (Relational Databases)
-* **Overview:** Authored custom SQL queries to extract production metrics, build broker watchlist trackers, and monitor pre-funding pipeline statuses. Developed complex SQL query logic used to define condition parameters for an in-house Automated Underwriting System (AUS).
+* **Overview:** Authored custom SQL queries to extract loan-level production metrics, build broker watchlist trackers, and monitor pre-funding and post-closing pipeline SLAs. Developed complex SQL query logic to define eligibility rules and condition parameters for an in-house Automated Underwriting System (AUS).
 
-### BytePro LOS Customization & Macro Logic
+### BytePro LOS Customization & Business Rules
 * **Stack:** JavaScript, BytePro Administrative Tools
-* **Overview:** Configured custom BytePro screens, data fields, and automated validation rules. Implemented JavaScript macros and pipeline views to enforce guidelines, flag incorrect data entries, and streamline cross-departmental file tracking.
+* **Overview:** Configured custom BytePro screens, data fields, calculated priority pipeline views, and automated field-validation rules. Implemented JavaScript macros to enforce agency/investor guidelines upfront and block invalid data combinations before they impacted downstream underwriting or shipping.
 
-### DataCamp Analytics & Engineering Portfolios
-* **Overview:** Completed hands-on data manipulation, cleaning, and transformation projects covering SQL, Python data structures, and relational database pipelines. 
-* *View full code repositories and interactive notebooks directly on my [DataCamp Profile](https://www.datacamp.com/portfolio/jmp5581).*
+### DataCamp Analytics & Engineering Portfolio
+* **Overview:** Completed hands-on data manipulation, cleaning, and transformation projects covering SQL querying, Python data structures (`pandas`), and relational database pipelines.
+* *View code repositories and interactive notebooks directly on my [DataCamp Portfolio](https://datacamp.com).*
 
 ---
 
 ## Technical Skills
 
-* **Data Analytics & Scripting:** SQL (Queries, Joins, Aggregations, Data Extraction), Python (`PyAutoGUI`, `Tkinter`, pandas/data cleaning concepts), JavaScript (BytePro Macros), Tableau, PowerShell.
-* **Mortgage Systems & Tools:** BytePro (Custom Screens, Fields, Rules, Pipelines), LendingQB, MERS, Fannie Mae DU / Freddie Mac LP, AUS Systems.
-* **Office & Productivity Suites:** Microsoft Excel (Advanced formulas, models), Word, PowerPoint, Outlook, Google Sheets Automation.
+* **Data Analytics & Scripting:** SQL (Queries, Joins, Aggregations, AUS Rule Logic), Python (`pandas`, `PyAutoGUI`, `Tkinter`), PowerShell, JavaScript (BytePro Macros), Tableau.
+* **Mortgage Systems & Platforms:** LendingQB (LQB), BytePro (Admin, Custom Screens, Business Rules, Pipelines), Point, MERS, Onslow Collateral Tracking, DocMagic, Fannie Mae DU / Freddie Mac LP, XML/FTP Data Imports.
+* **Spreadsheet & Reporting Automation:** Microsoft Excel (Multi-Tab Reconciliation Models, Pivot Tables, VLOOKUP/XLOOKUP), Google Sheets Automation, Microsoft Office Suite.
 
 ---
 
 ### Certifications
-<img align="left" src="image/data_analyst_professional_badge.png" alt="b1">
-
-<br/><br/>
-[Data Analyst Professional](https://www.datacamp.com/certificate/DA0021347299859)
-<br/><br/>
-
 <img align="left" src="image/data_engineer_associate_badge.png" alt="b2">
 
 <br/><br/>
 [Data Engineer Associate](https://www.datacamp.com/certificate/DEA0014782084487)
+<br/><br/>
+
+<img align="left" src="image/data_analyst_professional_badge.png" alt="b1">
+
+<br/><br/>
+[Data Analyst Professional](https://www.datacamp.com/certificate/DA0021347299859)
+
 
 ---
 
@@ -46,7 +51,7 @@
 *Nov 2024 – Nov 2026*
 * Audited, packaged, and delivered post-closing loan files to investors, clearing post-purchase conditions and collateral exceptions within strict SLA timelines.
 * Built multi-tab Excel reconciliation workbooks cross-referencing **LendingQB (LQB)** pipeline exports against **Onslow** MERS and collateral reports, automatically flagging status discrepancies and distributing loan-level action items across team worksheets.
-* **Endpoint-Compliant Workflow Automation:** Ported custom **Python** desktop automation workflows into native **PowerShell** scripts to automate LendingQB data entry and validation while adhering to strict enterprise endpoint security controls (ManageEngine).
+* Ported custom **Python** automation workflows into native **PowerShell** scripts to automate LendingQB data entry and daily audit routines within strict corporate endpoint security controls (ManageEngine).
 
 ### **Technical Upskilling & Independent Study**
 *Aug 2022 – Nov 2024*
